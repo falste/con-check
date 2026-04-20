@@ -1,0 +1,10 @@
+services:
+  monitor:
+    build: .
+    restart: unless-stopped
+    volumes:
+      - ./data:/data
+    environment:
+      ROUTER: 192.168.178.1
+      OUTSIDE: 1.1.1.1
+      INTERVAL: "30"
